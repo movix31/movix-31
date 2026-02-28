@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Mój Projekt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Witaj w moim projekcie!</h1>
+    <p>To jest prosty projekt HTML, CSS, JS.</p>
+    <script src="script.js"></script>
+</body>
+</html>

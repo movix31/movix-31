@@ -1,0 +1,2 @@
+console.log("Mój projekt działa!");
+alert("Witaj w moim projekcie!");
